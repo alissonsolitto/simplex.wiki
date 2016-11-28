@@ -10,4 +10,3 @@ O sistema é dividido em três partes:
 
 3. Resultados
  - Demonstra o resultado passo-a-passo no simplex
- - Inclui a possibilidade de realizar a analise de sensibilidade
